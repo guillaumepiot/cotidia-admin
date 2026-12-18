@@ -73,6 +73,6 @@ text-unidecode==1.0
 tinycss==0.4
 tqdm==4.19.4
 urllib3==1.22
-WeasyPrint==0.36
+WeasyPrint==70.0
 webencodings==0.5.1
 whitenoise==3.3.0
