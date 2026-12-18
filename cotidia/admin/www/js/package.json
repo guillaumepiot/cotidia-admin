@@ -16,7 +16,7 @@
     "@babel/polyfill": "^7.0.0",
     "@cotidia/react-ui": "^3.0.0",
     "algoliasearch": "^3.31.0",
-    "immutable": "^3.8.2",
+    "immutable": "^3.8.4",
     "lodash.isequal": "^4.5.0",
     "moment": "^2.23.0",
     "prop-types": "^15.6.2",
